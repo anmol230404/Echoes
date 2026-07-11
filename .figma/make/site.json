@@ -1,0 +1,16 @@
+{
+  "title": "Music Discovery Platform",
+  "description": "A React music discovery UI prototype built for Figma Make.",
+  "language": "en",
+  "icons": {
+    "icon": "/favicon.ico"
+  },
+  "openGraph": {
+    "image": ""
+  },
+  "analytics": {},
+  "customScripts": {},
+  "accessibility": {
+    "addBypassLinks": true
+  }
+}
